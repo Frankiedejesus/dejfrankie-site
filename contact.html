@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Frankie De Jesus</title>
+<meta name="claude:search" content="A contact page with large links for Instagram, email and phone, in a dark minimal layout.">
+<meta name="description" content="Reach Frankie De Jesus on Instagram, email or phone.">
+<meta property="og:title" content="Contact — Frankie De Jesus">
+<meta property="og:description" content="Reach Frankie De Jesus on Instagram, email or phone.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#050505">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+
+<div class="wrap page-head">
+  <p class="label on">Contact</p>
+  <h1 class="display">Let's talk.</h1>
+  <p class="lede">Instagram is usually fastest, but email and phone both go straight to me.</p>
+</div>
+<div class="wrap">
+  <div class="contact-list">
+    <a class="contact-row" href="https://instagram.com/dejfrankie" target="_blank" rel="noopener noreferrer" aria-label="Message Frankie on Instagram, @dejfrankie"><span class="label">Instagram</span><b>@dejfrankie</b></a>
+    <a class="contact-row" href="mailto:dejfrankie@yahoo.com" aria-label="Email Frankie at dejfrankie@yahoo.com"><span class="label">Email</span><b>dejfrankie@yahoo.com</b></a>
+    <a class="contact-row" href="tel:+17327038998" aria-label="Call or text Frankie at 732-703-8998"><span class="label">Phone</span><b>732-703-8998</b></a>
+  </div>
+  <div class="two-col" style="padding-block: clamp(48px, 8vw, 110px);">
+    <div><p class="label on">Send a message</p><h2 class="h2" style="margin-top:14px;">Tell me about the project</h2></div>
+    <form class="form" id="contact-form" novalidate>
+      <div class="pair">
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="pair">
+        <div class="field"><label for="f-brand">Company or brand (optional)</label><input id="f-brand" name="brand"></div>
+        <div class="field"><label for="f-service">Interested in</label>
+          <select id="f-service" name="service">
+            <option>UGC</option><option>Social Dancing</option><option>Content</option><option>Modeling</option>
+            <option>Advertisement Design</option><option>Creator Portfolio</option><option>Business Website</option><option>Something else</option>
+          </select></div>
+      </div>
+      <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required></textarea></div>
+      <div class="btn-row"><button class="btn solid" type="submit">Send message</button></div>
+      <p class="form-status" id="form-status" role="status"></p>
+    </form>
+  </div>
+</div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
