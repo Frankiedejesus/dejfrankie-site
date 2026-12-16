@@ -1,4 +1,4 @@
-/* Site behaviour. Content lives in js/data.js. */
+/* Site behaviour. Content lives in data.js. */
 
 document.documentElement.classList.add("js");
 
